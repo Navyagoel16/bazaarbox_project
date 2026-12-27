@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BazaarBox - Online Store</title>
+  <style>
+    /* Element selectors */
+    body { margin: 0; font-family: Arial; background-color: #eef1f6; color: #1d2433; }
+    header { background-color: #183a5a; color: white; padding: 10px 20px; }
+    h1 { font-size: 28px; margin: 0; }
+    footer { background-color: #183a5a; color: white; text-align: center; padding: 20px; }
+    input { padding: 10px; width: 180px; border: none; border-radius: 6px; }
+    button { background-color: #ffc233; padding: 10px 16px; border: none; border-radius: 6px; font-weight: bold; }
+
+    /* Class selectors */
+    .row { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; }
+    .menu { background-color: #24527a; padding: 12px 20px; justify-content: flex-start; }
+    .menu a { color: white; text-decoration: none; }
+    .card { background-color: white; width: 220px; padding: 16px; margin: 0 auto; text-align: center; border: 1px solid #d5dbe5; border-radius: 10px; box-shadow: 2px 2px 8px #c5ccd8; }
+    .picture { font-size: 80px; background-color: #eef1f6; padding: 20px; border-radius: 8px; }
+    .price { font-size: 22px; font-weight: bold; color: #16794c; }
+    .button { display: inline-block; background-color: #183a5a; color: white; padding: 12px 20px; border-radius: 6px; text-decoration: none; }
+
+    /* ID selectors */
+    #deals { background-color: #ffc233; margin: 20px; padding: 40px 20px; border-radius: 12px; text-align: center; }
+    #products { margin: 20px; }
+  </style>
+</head>
+<body>
+
+  <header class="row">
+    <h1>BazaarBox</h1>
+    <form>
+      <label for="q">Search</label>
+      <input type="search" id="q" name="q" placeholder="Search for products">
+      <button type="submit">Search</button>
+    </form>
+    <p>Cart (0)</p>
+  </header>
+
+  <nav class="row menu">
+    <a href="#deals">Deals</a>
+    <a href="#products">Products</a>
+    <a href="#help">Help</a>
+  </nav>
+
+  <main>
+    <section id="deals">
+      <h2>Year-end sale</h2>
+      <p>Up to 40% off on study and desk essentials.</p>
+      <a class="button" href="#products">Shop the sale</a>
+    </section>
+
+    <section id="products" class="row">
+      <article class="card">
+        <div class="picture">🎧</div>
+        <h3>Wireless headphones</h3>
+        <p class="price">₹1,499</p>
+        <button type="button">Add to cart</button>
+      </article>
+      <article class="card">
+        <div class="picture">🎒</div>
+        <h3>College backpack</h3>
+        <p class="price">₹899</p>
+        <button type="button">Add to cart</button>
+      </article>
+      <article class="card">
+        <div class="picture">⌚</div>
+        <h3>Smart watch</h3>
+        <p class="price">₹2,199</p>
+        <button type="button">Add to cart</button>
+      </article>
+      <article class="card">
+        <div class="picture">📚</div>
+        <h3>Notebook set</h3>
+        <p class="price">₹249</p>
+        <button type="button">Add to cart</button>
+      </article>
+    </section>
+  </main>
+
+  <footer id="help">
+    <p>Help: support@example.com</p>
+    <p>&copy; 2026 BazaarBox. A student practice project.</p>
+  </footer>
+
+</body>
+</html>
